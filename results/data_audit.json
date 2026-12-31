@@ -1,0 +1,74 @@
+{
+  "seed": 2026,
+  "nodes": 48,
+  "modules": 4,
+  "network_prior_edges": 302,
+  "simulator_edges": 288,
+  "withheld_targets": [
+    "N05",
+    "N11",
+    "N18",
+    "N22",
+    "N25",
+    "N34",
+    "N38",
+    "N43"
+  ],
+  "prior_sha256": "4d28702c1ba7085362e01a5a9c2db69b9d32ccbf048e20d02e3ee870b99960d5",
+  "intervention_pools": {
+    "familiar": 192,
+    "new_pairs": 112,
+    "new_targets": 16
+  },
+  "splits": {
+    "train": {
+      "samples": 2304,
+      "donors": 36,
+      "patterns_observed": 192,
+      "sha256": "9b0a4c7ab82b899a83abfe1a1dca7c7424dccf34c6a18fbd262fecd6d69799d7",
+      "mean_absolute_response": 0.08566886186599731
+    },
+    "validation": {
+      "samples": 320,
+      "donors": 10,
+      "patterns_observed": 154,
+      "sha256": "02725203aa03ad1b70613bd79311b5be855e283a85b88d7cccfe44664866c188",
+      "mean_absolute_response": 0.08511938899755478
+    },
+    "calibration": {
+      "samples": 384,
+      "donors": 12,
+      "patterns_observed": 165,
+      "sha256": "7513c5c43d968c8853ba8e807eb780bac6d3e56434c4900a3085643d697c7d41",
+      "mean_absolute_response": 0.08477134257555008
+    },
+    "nominal": {
+      "samples": 512,
+      "donors": 16,
+      "patterns_observed": 178,
+      "sha256": "e94a37c741c72300975fac3143cde67a6865fcc9fecfd245982c0500266cb5d4",
+      "mean_absolute_response": 0.08579616993665695
+    },
+    "new_pairs": {
+      "samples": 512,
+      "donors": 16,
+      "patterns_observed": 111,
+      "sha256": "bb722b019c0634c30f7201cdaca1e4eab3e5f93b95522c3e5a957d062c143a49",
+      "mean_absolute_response": 0.09533723443746567
+    },
+    "new_targets": {
+      "samples": 512,
+      "donors": 16,
+      "patterns_observed": 16,
+      "sha256": "6ae8ab164b5475b24a68015670b80c8db5cdd4f329660ced1cb97054cab7f70f",
+      "mean_absolute_response": 0.0690094456076622
+    }
+  },
+  "protocol": {
+    "donor_disjoint_across_partitions": true,
+    "heldout_pair_identity_disjoint": true,
+    "heldout_targets_excluded_from_training": true,
+    "same_test_donors_across_regimes": true,
+    "calibration_never_used_for_training": true
+  }
+}

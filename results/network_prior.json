@@ -1,0 +1,1614 @@
+{
+  "nodes": [
+    "N00",
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N09",
+    "N10",
+    "N11",
+    "N12",
+    "N13",
+    "N14",
+    "N15",
+    "N16",
+    "N17",
+    "N18",
+    "N19",
+    "N20",
+    "N21",
+    "N22",
+    "N23",
+    "N24",
+    "N25",
+    "N26",
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "N31",
+    "N32",
+    "N33",
+    "N34",
+    "N35",
+    "N36",
+    "N37",
+    "N38",
+    "N39",
+    "N40",
+    "N41",
+    "N42",
+    "N43",
+    "N44",
+    "N45",
+    "N46",
+    "N47"
+  ],
+  "groups": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "edges": [
+    {
+      "receiver": 0,
+      "sender": 1,
+      "sign": -1
+    },
+    {
+      "receiver": 0,
+      "sender": 2,
+      "sign": 1
+    },
+    {
+      "receiver": 0,
+      "sender": 5,
+      "sign": 1
+    },
+    {
+      "receiver": 0,
+      "sender": 29,
+      "sign": 1
+    },
+    {
+      "receiver": 0,
+      "sender": 30,
+      "sign": -1
+    },
+    {
+      "receiver": 0,
+      "sender": 45,
+      "sign": -1
+    },
+    {
+      "receiver": 1,
+      "sender": 4,
+      "sign": 1
+    },
+    {
+      "receiver": 1,
+      "sender": 7,
+      "sign": 1
+    },
+    {
+      "receiver": 1,
+      "sender": 9,
+      "sign": 1
+    },
+    {
+      "receiver": 1,
+      "sender": 10,
+      "sign": 1
+    },
+    {
+      "receiver": 1,
+      "sender": 11,
+      "sign": 1
+    },
+    {
+      "receiver": 1,
+      "sender": 18,
+      "sign": 1
+    },
+    {
+      "receiver": 1,
+      "sender": 19,
+      "sign": -1
+    },
+    {
+      "receiver": 2,
+      "sender": 3,
+      "sign": -1
+    },
+    {
+      "receiver": 2,
+      "sender": 7,
+      "sign": -1
+    },
+    {
+      "receiver": 2,
+      "sender": 9,
+      "sign": -1
+    },
+    {
+      "receiver": 2,
+      "sender": 11,
+      "sign": 1
+    },
+    {
+      "receiver": 2,
+      "sender": 18,
+      "sign": 1
+    },
+    {
+      "receiver": 2,
+      "sender": 19,
+      "sign": -1
+    },
+    {
+      "receiver": 3,
+      "sender": 1,
+      "sign": 1
+    },
+    {
+      "receiver": 3,
+      "sender": 7,
+      "sign": 1
+    },
+    {
+      "receiver": 3,
+      "sender": 8,
+      "sign": -1
+    },
+    {
+      "receiver": 3,
+      "sender": 9,
+      "sign": 1
+    },
+    {
+      "receiver": 3,
+      "sender": 35,
+      "sign": -1
+    },
+    {
+      "receiver": 3,
+      "sender": 43,
+      "sign": 1
+    },
+    {
+      "receiver": 4,
+      "sender": 5,
+      "sign": 1
+    },
+    {
+      "receiver": 4,
+      "sender": 7,
+      "sign": 1
+    },
+    {
+      "receiver": 4,
+      "sender": 8,
+      "sign": -1
+    },
+    {
+      "receiver": 4,
+      "sender": 17,
+      "sign": -1
+    },
+    {
+      "receiver": 4,
+      "sender": 38,
+      "sign": -1
+    },
+    {
+      "receiver": 5,
+      "sender": 0,
+      "sign": 1
+    },
+    {
+      "receiver": 5,
+      "sender": 2,
+      "sign": 1
+    },
+    {
+      "receiver": 5,
+      "sender": 10,
+      "sign": -1
+    },
+    {
+      "receiver": 5,
+      "sender": 30,
+      "sign": 1
+    },
+    {
+      "receiver": 5,
+      "sender": 35,
+      "sign": 1
+    },
+    {
+      "receiver": 5,
+      "sender": 38,
+      "sign": 1
+    },
+    {
+      "receiver": 6,
+      "sender": 2,
+      "sign": 1
+    },
+    {
+      "receiver": 6,
+      "sender": 9,
+      "sign": 1
+    },
+    {
+      "receiver": 6,
+      "sender": 10,
+      "sign": 1
+    },
+    {
+      "receiver": 6,
+      "sender": 11,
+      "sign": 1
+    },
+    {
+      "receiver": 6,
+      "sender": 30,
+      "sign": 1
+    },
+    {
+      "receiver": 6,
+      "sender": 32,
+      "sign": -1
+    },
+    {
+      "receiver": 6,
+      "sender": 47,
+      "sign": -1
+    },
+    {
+      "receiver": 7,
+      "sender": 0,
+      "sign": -1
+    },
+    {
+      "receiver": 7,
+      "sender": 6,
+      "sign": 1
+    },
+    {
+      "receiver": 7,
+      "sender": 8,
+      "sign": 1
+    },
+    {
+      "receiver": 7,
+      "sender": 11,
+      "sign": 1
+    },
+    {
+      "receiver": 7,
+      "sender": 19,
+      "sign": -1
+    },
+    {
+      "receiver": 7,
+      "sender": 46,
+      "sign": 1
+    },
+    {
+      "receiver": 8,
+      "sender": 0,
+      "sign": -1
+    },
+    {
+      "receiver": 8,
+      "sender": 1,
+      "sign": 1
+    },
+    {
+      "receiver": 8,
+      "sender": 3,
+      "sign": -1
+    },
+    {
+      "receiver": 8,
+      "sender": 5,
+      "sign": -1
+    },
+    {
+      "receiver": 8,
+      "sender": 13,
+      "sign": -1
+    },
+    {
+      "receiver": 8,
+      "sender": 25,
+      "sign": -1
+    },
+    {
+      "receiver": 8,
+      "sender": 40,
+      "sign": 1
+    },
+    {
+      "receiver": 9,
+      "sender": 0,
+      "sign": 1
+    },
+    {
+      "receiver": 9,
+      "sender": 4,
+      "sign": 1
+    },
+    {
+      "receiver": 9,
+      "sender": 8,
+      "sign": -1
+    },
+    {
+      "receiver": 9,
+      "sender": 11,
+      "sign": -1
+    },
+    {
+      "receiver": 9,
+      "sender": 16,
+      "sign": 1
+    },
+    {
+      "receiver": 9,
+      "sender": 21,
+      "sign": 1
+    },
+    {
+      "receiver": 9,
+      "sender": 32,
+      "sign": 1
+    },
+    {
+      "receiver": 10,
+      "sender": 1,
+      "sign": 1
+    },
+    {
+      "receiver": 10,
+      "sender": 7,
+      "sign": -1
+    },
+    {
+      "receiver": 10,
+      "sender": 8,
+      "sign": -1
+    },
+    {
+      "receiver": 10,
+      "sender": 13,
+      "sign": 1
+    },
+    {
+      "receiver": 10,
+      "sender": 19,
+      "sign": -1
+    },
+    {
+      "receiver": 11,
+      "sender": 3,
+      "sign": -1
+    },
+    {
+      "receiver": 11,
+      "sender": 5,
+      "sign": -1
+    },
+    {
+      "receiver": 11,
+      "sender": 6,
+      "sign": -1
+    },
+    {
+      "receiver": 11,
+      "sender": 20,
+      "sign": 1
+    },
+    {
+      "receiver": 12,
+      "sender": 13,
+      "sign": 1
+    },
+    {
+      "receiver": 12,
+      "sender": 16,
+      "sign": -1
+    },
+    {
+      "receiver": 12,
+      "sender": 18,
+      "sign": -1
+    },
+    {
+      "receiver": 12,
+      "sender": 21,
+      "sign": -1
+    },
+    {
+      "receiver": 12,
+      "sender": 27,
+      "sign": -1
+    },
+    {
+      "receiver": 12,
+      "sender": 41,
+      "sign": 1
+    },
+    {
+      "receiver": 12,
+      "sender": 43,
+      "sign": 1
+    },
+    {
+      "receiver": 13,
+      "sender": 1,
+      "sign": -1
+    },
+    {
+      "receiver": 13,
+      "sender": 12,
+      "sign": 1
+    },
+    {
+      "receiver": 13,
+      "sender": 16,
+      "sign": -1
+    },
+    {
+      "receiver": 13,
+      "sender": 17,
+      "sign": 1
+    },
+    {
+      "receiver": 13,
+      "sender": 18,
+      "sign": 1
+    },
+    {
+      "receiver": 13,
+      "sender": 20,
+      "sign": -1
+    },
+    {
+      "receiver": 13,
+      "sender": 42,
+      "sign": 1
+    },
+    {
+      "receiver": 14,
+      "sender": 4,
+      "sign": 1
+    },
+    {
+      "receiver": 14,
+      "sender": 13,
+      "sign": 1
+    },
+    {
+      "receiver": 14,
+      "sender": 17,
+      "sign": 1
+    },
+    {
+      "receiver": 14,
+      "sender": 19,
+      "sign": -1
+    },
+    {
+      "receiver": 14,
+      "sender": 22,
+      "sign": 1
+    },
+    {
+      "receiver": 14,
+      "sender": 28,
+      "sign": -1
+    },
+    {
+      "receiver": 14,
+      "sender": 40,
+      "sign": -1
+    },
+    {
+      "receiver": 15,
+      "sender": 12,
+      "sign": 1
+    },
+    {
+      "receiver": 15,
+      "sender": 19,
+      "sign": 1
+    },
+    {
+      "receiver": 15,
+      "sender": 21,
+      "sign": 1
+    },
+    {
+      "receiver": 15,
+      "sender": 23,
+      "sign": 1
+    },
+    {
+      "receiver": 15,
+      "sender": 29,
+      "sign": -1
+    },
+    {
+      "receiver": 15,
+      "sender": 35,
+      "sign": -1
+    },
+    {
+      "receiver": 16,
+      "sender": 1,
+      "sign": -1
+    },
+    {
+      "receiver": 16,
+      "sender": 12,
+      "sign": 1
+    },
+    {
+      "receiver": 16,
+      "sender": 15,
+      "sign": 1
+    },
+    {
+      "receiver": 16,
+      "sender": 17,
+      "sign": -1
+    },
+    {
+      "receiver": 16,
+      "sender": 18,
+      "sign": 1
+    },
+    {
+      "receiver": 16,
+      "sender": 27,
+      "sign": -1
+    },
+    {
+      "receiver": 16,
+      "sender": 34,
+      "sign": 1
+    },
+    {
+      "receiver": 17,
+      "sender": 5,
+      "sign": -1
+    },
+    {
+      "receiver": 17,
+      "sender": 13,
+      "sign": 1
+    },
+    {
+      "receiver": 17,
+      "sender": 19,
+      "sign": 1
+    },
+    {
+      "receiver": 17,
+      "sender": 23,
+      "sign": -1
+    },
+    {
+      "receiver": 17,
+      "sender": 29,
+      "sign": 1
+    },
+    {
+      "receiver": 17,
+      "sender": 31,
+      "sign": 1
+    },
+    {
+      "receiver": 18,
+      "sender": 6,
+      "sign": 1
+    },
+    {
+      "receiver": 18,
+      "sender": 9,
+      "sign": 1
+    },
+    {
+      "receiver": 18,
+      "sender": 15,
+      "sign": -1
+    },
+    {
+      "receiver": 18,
+      "sender": 16,
+      "sign": -1
+    },
+    {
+      "receiver": 18,
+      "sender": 19,
+      "sign": -1
+    },
+    {
+      "receiver": 18,
+      "sender": 20,
+      "sign": 1
+    },
+    {
+      "receiver": 18,
+      "sender": 45,
+      "sign": -1
+    },
+    {
+      "receiver": 19,
+      "sender": 12,
+      "sign": 1
+    },
+    {
+      "receiver": 19,
+      "sender": 13,
+      "sign": -1
+    },
+    {
+      "receiver": 19,
+      "sender": 21,
+      "sign": 1
+    },
+    {
+      "receiver": 19,
+      "sender": 34,
+      "sign": -1
+    },
+    {
+      "receiver": 19,
+      "sender": 37,
+      "sign": 1
+    },
+    {
+      "receiver": 20,
+      "sender": 14,
+      "sign": 1
+    },
+    {
+      "receiver": 20,
+      "sender": 18,
+      "sign": -1
+    },
+    {
+      "receiver": 20,
+      "sender": 21,
+      "sign": -1
+    },
+    {
+      "receiver": 20,
+      "sender": 23,
+      "sign": 1
+    },
+    {
+      "receiver": 20,
+      "sender": 33,
+      "sign": -1
+    },
+    {
+      "receiver": 20,
+      "sender": 34,
+      "sign": 1
+    },
+    {
+      "receiver": 21,
+      "sender": 2,
+      "sign": -1
+    },
+    {
+      "receiver": 21,
+      "sender": 15,
+      "sign": -1
+    },
+    {
+      "receiver": 21,
+      "sender": 17,
+      "sign": -1
+    },
+    {
+      "receiver": 21,
+      "sender": 19,
+      "sign": 1
+    },
+    {
+      "receiver": 21,
+      "sender": 23,
+      "sign": -1
+    },
+    {
+      "receiver": 21,
+      "sender": 30,
+      "sign": 1
+    },
+    {
+      "receiver": 21,
+      "sender": 40,
+      "sign": 1
+    },
+    {
+      "receiver": 22,
+      "sender": 14,
+      "sign": 1
+    },
+    {
+      "receiver": 22,
+      "sender": 21,
+      "sign": 1
+    },
+    {
+      "receiver": 22,
+      "sender": 23,
+      "sign": -1
+    },
+    {
+      "receiver": 22,
+      "sender": 31,
+      "sign": 1
+    },
+    {
+      "receiver": 22,
+      "sender": 32,
+      "sign": -1
+    },
+    {
+      "receiver": 22,
+      "sender": 42,
+      "sign": -1
+    },
+    {
+      "receiver": 23,
+      "sender": 4,
+      "sign": 1
+    },
+    {
+      "receiver": 23,
+      "sender": 17,
+      "sign": 1
+    },
+    {
+      "receiver": 23,
+      "sender": 19,
+      "sign": 1
+    },
+    {
+      "receiver": 23,
+      "sender": 21,
+      "sign": -1
+    },
+    {
+      "receiver": 23,
+      "sender": 41,
+      "sign": 1
+    },
+    {
+      "receiver": 23,
+      "sender": 45,
+      "sign": -1
+    },
+    {
+      "receiver": 24,
+      "sender": 27,
+      "sign": -1
+    },
+    {
+      "receiver": 24,
+      "sender": 28,
+      "sign": 1
+    },
+    {
+      "receiver": 24,
+      "sender": 34,
+      "sign": 1
+    },
+    {
+      "receiver": 24,
+      "sender": 35,
+      "sign": 1
+    },
+    {
+      "receiver": 24,
+      "sender": 43,
+      "sign": -1
+    },
+    {
+      "receiver": 24,
+      "sender": 44,
+      "sign": -1
+    },
+    {
+      "receiver": 25,
+      "sender": 21,
+      "sign": -1
+    },
+    {
+      "receiver": 25,
+      "sender": 24,
+      "sign": -1
+    },
+    {
+      "receiver": 25,
+      "sender": 27,
+      "sign": -1
+    },
+    {
+      "receiver": 25,
+      "sender": 28,
+      "sign": -1
+    },
+    {
+      "receiver": 25,
+      "sender": 34,
+      "sign": 1
+    },
+    {
+      "receiver": 25,
+      "sender": 42,
+      "sign": 1
+    },
+    {
+      "receiver": 26,
+      "sender": 5,
+      "sign": -1
+    },
+    {
+      "receiver": 26,
+      "sender": 30,
+      "sign": -1
+    },
+    {
+      "receiver": 26,
+      "sender": 31,
+      "sign": -1
+    },
+    {
+      "receiver": 26,
+      "sender": 32,
+      "sign": -1
+    },
+    {
+      "receiver": 27,
+      "sender": 22,
+      "sign": -1
+    },
+    {
+      "receiver": 27,
+      "sender": 28,
+      "sign": 1
+    },
+    {
+      "receiver": 27,
+      "sender": 31,
+      "sign": -1
+    },
+    {
+      "receiver": 27,
+      "sender": 32,
+      "sign": -1
+    },
+    {
+      "receiver": 27,
+      "sender": 34,
+      "sign": -1
+    },
+    {
+      "receiver": 27,
+      "sender": 38,
+      "sign": -1
+    },
+    {
+      "receiver": 28,
+      "sender": 2,
+      "sign": -1
+    },
+    {
+      "receiver": 28,
+      "sender": 24,
+      "sign": 1
+    },
+    {
+      "receiver": 28,
+      "sender": 25,
+      "sign": -1
+    },
+    {
+      "receiver": 28,
+      "sender": 27,
+      "sign": -1
+    },
+    {
+      "receiver": 28,
+      "sender": 29,
+      "sign": -1
+    },
+    {
+      "receiver": 28,
+      "sender": 39,
+      "sign": 1
+    },
+    {
+      "receiver": 29,
+      "sender": 19,
+      "sign": 1
+    },
+    {
+      "receiver": 29,
+      "sender": 21,
+      "sign": 1
+    },
+    {
+      "receiver": 29,
+      "sender": 24,
+      "sign": 1
+    },
+    {
+      "receiver": 29,
+      "sender": 30,
+      "sign": 1
+    },
+    {
+      "receiver": 29,
+      "sender": 34,
+      "sign": 1
+    },
+    {
+      "receiver": 29,
+      "sender": 35,
+      "sign": -1
+    },
+    {
+      "receiver": 30,
+      "sender": 12,
+      "sign": 1
+    },
+    {
+      "receiver": 30,
+      "sender": 26,
+      "sign": 1
+    },
+    {
+      "receiver": 30,
+      "sender": 32,
+      "sign": 1
+    },
+    {
+      "receiver": 30,
+      "sender": 34,
+      "sign": 1
+    },
+    {
+      "receiver": 30,
+      "sender": 35,
+      "sign": -1
+    },
+    {
+      "receiver": 30,
+      "sender": 42,
+      "sign": -1
+    },
+    {
+      "receiver": 31,
+      "sender": 5,
+      "sign": -1
+    },
+    {
+      "receiver": 31,
+      "sender": 13,
+      "sign": 1
+    },
+    {
+      "receiver": 31,
+      "sender": 22,
+      "sign": -1
+    },
+    {
+      "receiver": 31,
+      "sender": 28,
+      "sign": 1
+    },
+    {
+      "receiver": 31,
+      "sender": 32,
+      "sign": -1
+    },
+    {
+      "receiver": 31,
+      "sender": 33,
+      "sign": 1
+    },
+    {
+      "receiver": 31,
+      "sender": 35,
+      "sign": -1
+    },
+    {
+      "receiver": 32,
+      "sender": 13,
+      "sign": -1
+    },
+    {
+      "receiver": 32,
+      "sender": 18,
+      "sign": 1
+    },
+    {
+      "receiver": 32,
+      "sender": 19,
+      "sign": -1
+    },
+    {
+      "receiver": 32,
+      "sender": 30,
+      "sign": 1
+    },
+    {
+      "receiver": 32,
+      "sender": 34,
+      "sign": 1
+    },
+    {
+      "receiver": 32,
+      "sender": 35,
+      "sign": -1
+    },
+    {
+      "receiver": 33,
+      "sender": 3,
+      "sign": -1
+    },
+    {
+      "receiver": 33,
+      "sender": 18,
+      "sign": 1
+    },
+    {
+      "receiver": 33,
+      "sender": 24,
+      "sign": -1
+    },
+    {
+      "receiver": 33,
+      "sender": 25,
+      "sign": -1
+    },
+    {
+      "receiver": 33,
+      "sender": 26,
+      "sign": -1
+    },
+    {
+      "receiver": 33,
+      "sender": 29,
+      "sign": 1
+    },
+    {
+      "receiver": 33,
+      "sender": 32,
+      "sign": -1
+    },
+    {
+      "receiver": 34,
+      "sender": 5,
+      "sign": 1
+    },
+    {
+      "receiver": 34,
+      "sender": 11,
+      "sign": 1
+    },
+    {
+      "receiver": 34,
+      "sender": 27,
+      "sign": 1
+    },
+    {
+      "receiver": 34,
+      "sender": 30,
+      "sign": -1
+    },
+    {
+      "receiver": 34,
+      "sender": 31,
+      "sign": 1
+    },
+    {
+      "receiver": 34,
+      "sender": 38,
+      "sign": 1
+    },
+    {
+      "receiver": 35,
+      "sender": 20,
+      "sign": 1
+    },
+    {
+      "receiver": 35,
+      "sender": 24,
+      "sign": -1
+    },
+    {
+      "receiver": 35,
+      "sender": 28,
+      "sign": 1
+    },
+    {
+      "receiver": 35,
+      "sender": 31,
+      "sign": 1
+    },
+    {
+      "receiver": 35,
+      "sender": 33,
+      "sign": -1
+    },
+    {
+      "receiver": 35,
+      "sender": 34,
+      "sign": 1
+    },
+    {
+      "receiver": 36,
+      "sender": 1,
+      "sign": -1
+    },
+    {
+      "receiver": 36,
+      "sender": 6,
+      "sign": -1
+    },
+    {
+      "receiver": 36,
+      "sender": 23,
+      "sign": 1
+    },
+    {
+      "receiver": 36,
+      "sender": 38,
+      "sign": -1
+    },
+    {
+      "receiver": 36,
+      "sender": 39,
+      "sign": -1
+    },
+    {
+      "receiver": 36,
+      "sender": 41,
+      "sign": 1
+    },
+    {
+      "receiver": 36,
+      "sender": 43,
+      "sign": 1
+    },
+    {
+      "receiver": 37,
+      "sender": 16,
+      "sign": 1
+    },
+    {
+      "receiver": 37,
+      "sender": 19,
+      "sign": -1
+    },
+    {
+      "receiver": 37,
+      "sender": 20,
+      "sign": -1
+    },
+    {
+      "receiver": 37,
+      "sender": 36,
+      "sign": -1
+    },
+    {
+      "receiver": 37,
+      "sender": 41,
+      "sign": 1
+    },
+    {
+      "receiver": 37,
+      "sender": 42,
+      "sign": 1
+    },
+    {
+      "receiver": 37,
+      "sender": 44,
+      "sign": -1
+    },
+    {
+      "receiver": 38,
+      "sender": 19,
+      "sign": -1
+    },
+    {
+      "receiver": 38,
+      "sender": 22,
+      "sign": -1
+    },
+    {
+      "receiver": 38,
+      "sender": 32,
+      "sign": 1
+    },
+    {
+      "receiver": 38,
+      "sender": 37,
+      "sign": 1
+    },
+    {
+      "receiver": 38,
+      "sender": 44,
+      "sign": 1
+    },
+    {
+      "receiver": 38,
+      "sender": 45,
+      "sign": -1
+    },
+    {
+      "receiver": 38,
+      "sender": 46,
+      "sign": -1
+    },
+    {
+      "receiver": 39,
+      "sender": 10,
+      "sign": -1
+    },
+    {
+      "receiver": 39,
+      "sender": 36,
+      "sign": 1
+    },
+    {
+      "receiver": 39,
+      "sender": 37,
+      "sign": 1
+    },
+    {
+      "receiver": 39,
+      "sender": 38,
+      "sign": -1
+    },
+    {
+      "receiver": 39,
+      "sender": 43,
+      "sign": 1
+    },
+    {
+      "receiver": 39,
+      "sender": 46,
+      "sign": -1
+    },
+    {
+      "receiver": 40,
+      "sender": 22,
+      "sign": -1
+    },
+    {
+      "receiver": 40,
+      "sender": 27,
+      "sign": -1
+    },
+    {
+      "receiver": 40,
+      "sender": 29,
+      "sign": -1
+    },
+    {
+      "receiver": 40,
+      "sender": 36,
+      "sign": -1
+    },
+    {
+      "receiver": 40,
+      "sender": 39,
+      "sign": 1
+    },
+    {
+      "receiver": 40,
+      "sender": 46,
+      "sign": 1
+    },
+    {
+      "receiver": 40,
+      "sender": 47,
+      "sign": -1
+    },
+    {
+      "receiver": 41,
+      "sender": 22,
+      "sign": 1
+    },
+    {
+      "receiver": 41,
+      "sender": 25,
+      "sign": 1
+    },
+    {
+      "receiver": 41,
+      "sender": 28,
+      "sign": -1
+    },
+    {
+      "receiver": 41,
+      "sender": 36,
+      "sign": -1
+    },
+    {
+      "receiver": 41,
+      "sender": 37,
+      "sign": 1
+    },
+    {
+      "receiver": 41,
+      "sender": 38,
+      "sign": -1
+    },
+    {
+      "receiver": 41,
+      "sender": 45,
+      "sign": -1
+    },
+    {
+      "receiver": 42,
+      "sender": 8,
+      "sign": 1
+    },
+    {
+      "receiver": 42,
+      "sender": 25,
+      "sign": -1
+    },
+    {
+      "receiver": 42,
+      "sender": 29,
+      "sign": 1
+    },
+    {
+      "receiver": 42,
+      "sender": 40,
+      "sign": 1
+    },
+    {
+      "receiver": 42,
+      "sender": 43,
+      "sign": 1
+    },
+    {
+      "receiver": 42,
+      "sender": 44,
+      "sign": -1
+    },
+    {
+      "receiver": 42,
+      "sender": 45,
+      "sign": -1
+    },
+    {
+      "receiver": 43,
+      "sender": 8,
+      "sign": -1
+    },
+    {
+      "receiver": 43,
+      "sender": 15,
+      "sign": -1
+    },
+    {
+      "receiver": 43,
+      "sender": 25,
+      "sign": 1
+    },
+    {
+      "receiver": 43,
+      "sender": 36,
+      "sign": 1
+    },
+    {
+      "receiver": 43,
+      "sender": 42,
+      "sign": -1
+    },
+    {
+      "receiver": 43,
+      "sender": 44,
+      "sign": 1
+    },
+    {
+      "receiver": 43,
+      "sender": 46,
+      "sign": 1
+    },
+    {
+      "receiver": 44,
+      "sender": 12,
+      "sign": 1
+    },
+    {
+      "receiver": 44,
+      "sender": 33,
+      "sign": 1
+    },
+    {
+      "receiver": 44,
+      "sender": 36,
+      "sign": -1
+    },
+    {
+      "receiver": 44,
+      "sender": 37,
+      "sign": -1
+    },
+    {
+      "receiver": 44,
+      "sender": 41,
+      "sign": -1
+    },
+    {
+      "receiver": 44,
+      "sender": 46,
+      "sign": 1
+    },
+    {
+      "receiver": 45,
+      "sender": 7,
+      "sign": -1
+    },
+    {
+      "receiver": 45,
+      "sender": 27,
+      "sign": -1
+    },
+    {
+      "receiver": 45,
+      "sender": 36,
+      "sign": -1
+    },
+    {
+      "receiver": 45,
+      "sender": 39,
+      "sign": 1
+    },
+    {
+      "receiver": 45,
+      "sender": 46,
+      "sign": 1
+    },
+    {
+      "receiver": 45,
+      "sender": 47,
+      "sign": -1
+    },
+    {
+      "receiver": 46,
+      "sender": 0,
+      "sign": -1
+    },
+    {
+      "receiver": 46,
+      "sender": 4,
+      "sign": -1
+    },
+    {
+      "receiver": 46,
+      "sender": 35,
+      "sign": 1
+    },
+    {
+      "receiver": 46,
+      "sender": 36,
+      "sign": 1
+    },
+    {
+      "receiver": 46,
+      "sender": 42,
+      "sign": 1
+    },
+    {
+      "receiver": 46,
+      "sender": 43,
+      "sign": 1
+    },
+    {
+      "receiver": 46,
+      "sender": 45,
+      "sign": 1
+    },
+    {
+      "receiver": 47,
+      "sender": 7,
+      "sign": 1
+    },
+    {
+      "receiver": 47,
+      "sender": 22,
+      "sign": -1
+    },
+    {
+      "receiver": 47,
+      "sender": 29,
+      "sign": 1
+    },
+    {
+      "receiver": 47,
+      "sender": 38,
+      "sign": 1
+    },
+    {
+      "receiver": 47,
+      "sender": 39,
+      "sign": 1
+    },
+    {
+      "receiver": 47,
+      "sender": 42,
+      "sign": -1
+    },
+    {
+      "receiver": 47,
+      "sender": 44,
+      "sign": 1
+    }
+  ]
+}

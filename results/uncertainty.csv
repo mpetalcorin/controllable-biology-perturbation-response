@@ -1,0 +1,4 @@
+regime,entry_coverage,simultaneous_donor_coverage,mean_interval_width,donors
+nominal,1.0,1.0,0.839164674282074,16
+new_pairs,1.0,1.0,0.8421760201454163,16
+new_targets,1.0,1.0,0.8379130363464355,16

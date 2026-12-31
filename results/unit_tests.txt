@@ -1,0 +1,16 @@
+test_additive_baseline (test_pipeline.PipelineTests.test_additive_baseline) ... ok
+test_calibration_donor_level (test_pipeline.PipelineTests.test_calibration_donor_level) ... ok
+test_deterministic_generation (test_pipeline.PipelineTests.test_deterministic_generation) ... ok
+test_intervention_canonical (test_pipeline.PipelineTests.test_intervention_canonical) ... ok
+test_metrics_and_bootstrap (test_pipeline.PipelineTests.test_metrics_and_bootstrap) ... ok
+test_model_shape_and_gradients (test_pipeline.PipelineTests.test_model_shape_and_gradients) ... ok
+test_network_sanity (test_pipeline.PipelineTests.test_network_sanity) ... ok
+test_reproducible_training (test_pipeline.PipelineTests.test_reproducible_training) ... ok
+test_service_synthetic_bundle (test_pipeline.PipelineTests.test_service_synthetic_bundle) ... ok
+test_split_leakage (test_pipeline.PipelineTests.test_split_leakage) ... ok
+test_zero_intervention (test_pipeline.PipelineTests.test_zero_intervention) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.833s
+
+OK

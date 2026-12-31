@@ -1,0 +1,37 @@
+{
+  "dense": {
+    "best_epoch": 28,
+    "validation_loss": 0.0075907232239842415,
+    "parameters": 28176,
+    "seconds": 2.6505622579999226,
+    "epochs_executed": 30
+  },
+  "graph_shuffled": {
+    "best_epoch": 25,
+    "validation_loss": 0.010898894630372524,
+    "parameters": 6887,
+    "seconds": 12.90871069900004,
+    "epochs_executed": 30
+  },
+  "graph_seed1": {
+    "best_epoch": 26,
+    "validation_loss": 0.007461007218807936,
+    "parameters": 6887,
+    "seconds": 10.569310454999936,
+    "epochs_executed": 30
+  },
+  "graph_seed2": {
+    "best_epoch": 27,
+    "validation_loss": 0.007441969588398933,
+    "parameters": 6887,
+    "seconds": 9.944778797000026,
+    "epochs_executed": 30
+  },
+  "graph_seed3": {
+    "best_epoch": 29,
+    "validation_loss": 0.007489989046007395,
+    "parameters": 6887,
+    "seconds": 10.58092468999996,
+    "epochs_executed": 30
+  }
+}

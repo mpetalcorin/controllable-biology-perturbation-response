@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Controllable Biology | Research Explorer</title>
+<style>
+:root{--ink:#182c3d;--muted:#587083;--line:#dce5e8;--accent:#087e8b;--amber:#b45309;--bg:#f3f7f8;--panel:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,sans-serif}header{background:#123647;color:white;padding:36px 6% 28px}header h1{font-size:clamp(26px,4vw,42px);margin:0;letter-spacing:-.035em}header p{max-width:780px;margin:8px 0 0;color:#d5e8eb}
+main{max-width:1240px;margin:auto;padding:24px 26px 36px}.notice{border-left:4px solid #c8841c;background:#fff9ed;padding:12px 16px;margin-bottom:18px;color:#674713}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}.metric strong{font-size:28px;display:block;color:#087e8b;letter-spacing:-.03em}.metric small{color:var(--muted)}section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;margin:18px 0}h2{margin:0 0 6px;font-size:21px}p{margin:5px 0 12px}.muted{color:var(--muted)}.controls{display:flex;gap:14px;flex-wrap:wrap;align-items:end;margin:16px 0}label{display:block;font-weight:600;font-size:13px;color:var(--muted)}select{display:block;min-width:190px;margin-top:5px;padding:9px 12px;border:1px solid #c4d4d9;border-radius:7px;background:white;color:var(--ink);font:inherit}.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--muted);margin:3px 0 12px}.legend span:before{content:"";display:inline-block;width:16px;height:3px;margin-right:5px;vertical-align:middle;background:var(--c)}.barrow{display:grid;grid-template-columns:150px minmax(0,1fr) 84px;gap:12px;align-items:center;margin:9px 0}.track{background:#eef3f5;border-radius:3px;overflow:hidden;height:18px}.bar{height:100%;background:#6395a4}.bar.best{background:var(--accent)}.value{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}th{background:#f1f6f7;color:var(--muted);font-weight:600}td.num{text-align:right;font-variant-numeric:tabular-nums}canvas{display:block;width:100%;height:300px}.flag{color:#92400e;font-weight:600}.fine{font-size:12px;color:var(--muted)}footer{text-align:center;padding:5px 10px 22px;color:var(--muted);font-size:12px}@media(max-width:660px){main{padding:16px}.metrics{grid-template-columns:1fr}.barrow{grid-template-columns:105px minmax(0,1fr) 63px;font-size:12px}section{padding:14px}select{min-width:150px}}
+</style></head>
+<body><header><h1>Controllable Biology</h1><p>Investigate predictive response, generalisation and calibration in a synthetic regulatory network.</p></header>
+<main>
+<div class="notice"><strong>Research simulation only.</strong> The 48 anonymous nodes, expression proxies and symbolic interventions do not represent real genes or clinical observations. This explorer displays previously measured results.</div>
+<div class="metrics">
+ <div class="metric"><small>Training observations</small><strong>2,304</strong><small>36 independent artificial donors</small></div>
+ <div class="metric"><small>Independent test donors</small><strong>16</strong><small>512 observations per evaluation regime</small></div>
+ <div class="metric"><small>Network size</small><strong>48 nodes</strong><small>Four artificial modules; eight withheld targets</small></div>
+</div>
+<section aria-labelledby="compare"><h2 id="compare">Held-out model comparison</h2><p class="muted">Lower error is better. Non-target errors exclude directly intervened nodes.</p>
+<div class="controls"><label>Evaluation regime<select id="regime"><option value="nominal">Familiar intervention pool</option><option value="new_pairs">Unseen pair identities</option><option value="new_targets" selected>Withheld targets</option></select></label>
+<label>Error measure<select id="metric"><option value="latent_non_target_rmse">Latent non-target RMSE</option><option value="non_target_rmse">Observed non-target RMSE</option><option value="rmse">Observed overall RMSE</option></select></label></div>
+<div id="bars" aria-live="polite"></div><p id="finding" class="muted"></p>
+</section>
+<section aria-labelledby="response"><h2 id="response">Example response trace</h2><p class="muted">Select a fixed held-out observation. The band is calibrated on independent familiar-pattern donor groups.</p>
+<div class="controls"><label>Example<select id="scenario"></select></label></div><p id="scenario-meta"></p>
+<div class="legend"><span style="--c:#087e8b">Ensemble</span><span style="--c:#65788b">Observed proxy</span><span style="--c:#b45309">Simulator truth</span><span style="--c:#b6d9dc">Calibrated interval</span><span style="--c:#b91c1c">Intervention node</span></div>
+<canvas id="plot" role="img" aria-label="Predicted and observed response by artificial node, with uncertainty band"></canvas>
+<details><summary>View accessible numerical trace</summary><div class="tablewrap"><table><thead><tr><th>Node</th><th>Prediction</th><th>Observed</th><th>Latent truth</th><th>Lower</th><th>Upper</th></tr></thead><tbody id="trace-table"></tbody></table></div></details>
+</section>
+<section aria-labelledby="cal"><h2 id="cal">Calibration coverage and width</h2><p class="muted">All-entry donor coverage is a stringent grouped endpoint. Full coverage here accompanies broad intervals; it is not a claim of predictive certainty.</p><div class="tablewrap"><table><thead><tr><th>Regime</th><th>Entry coverage</th><th>All-entry donor coverage</th><th>Mean interval width</th></tr></thead><tbody id="coverage-table"></tbody></table></div></section>
+</main><footer>Offline measurement explorer. No real biological interventions, remote requests or equipment integration.</footer>
+<script type="application/json" id="payload">__RESEARCH_DATA__</script>
+<script>
+const data=JSON.parse(document.getElementById('payload').textContent);
+const names={zero:"Zero response",additive:"Additive",ridge:"Ridge",dense:"Dense network",graph_shuffled:"Shuffled graph",graph_single:"Single graph",graph_ensemble:"Graph ensemble"};
+const regimes={nominal:"Familiar pool",new_pairs:"Unseen pair identities",new_targets:"Withheld targets"};
+const $=id=>document.getElementById(id);
+function renderBars(){
+ const regime=$("regime").value,metric=$("metric").value;
+ const rows=data.metrics.filter(r=>r.regime===regime).sort((a,b)=>a[metric]-b[metric]);const max=Math.max(...rows.map(r=>r[metric]))*1.07;
+ $("bars").replaceChildren();
+ rows.forEach((r,i)=>{const row=document.createElement("div");row.className="barrow";const name=document.createElement("span");name.textContent=names[r.model];const track=document.createElement("div");track.className="track";const bar=document.createElement("div");bar.className="bar"+(i===0?" best":"");bar.style.width=(100*r[metric]/max)+"%";track.append(bar);const val=document.createElement("span");val.className="value";val.textContent=r[metric].toFixed(4);row.append(name,track,val);$("bars").append(row)});
+ $("finding").textContent=names[rows[0].model]+" has the lowest selected error in this regime ("+rows[0][metric].toFixed(4)+"). These measurements describe one artificial network.";
+}
+function renderScenario(){
+ const s=data.scenarios[Number($("scenario").value)||0],cv=$("plot"),ctx=cv.getContext("2d"),w=cv.clientWidth,h=cv.clientHeight,dpr=window.devicePixelRatio||1;
+ cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);ctx.scale(dpr,dpr);ctx.clearRect(0,0,w,h);
+ const low=Math.min(...s.lower,...s.observed,...s.latent),high=Math.max(...s.upper,...s.observed,...s.latent),m={l:50,r:15,t:14,b:35},X=i=>m.l+i*(w-m.l-m.r)/47,Y=v=>m.t+(high-v)*(h-m.t-m.b)/(high-low||1);
+ ctx.font="12px system-ui";ctx.strokeStyle="#e0e8eb";ctx.fillStyle="#587083";ctx.textAlign="right";
+ for(let i=0;i<5;i++){const v=low+(high-low)*i/4;ctx.beginPath();ctx.moveTo(m.l,Y(v));ctx.lineTo(w-m.r,Y(v));ctx.stroke();ctx.fillText(v.toFixed(2),m.l-7,Y(v)+4)}
+ ctx.fillStyle="rgba(8,126,139,.17)";ctx.beginPath();s.upper.forEach((v,i)=>i?ctx.lineTo(X(i),Y(v)):ctx.moveTo(X(i),Y(v)));for(let i=47;i>=0;i--)ctx.lineTo(X(i),Y(s.lower[i]));ctx.closePath();ctx.fill();
+ s.selected_nodes.forEach(i=>{ctx.strokeStyle="#b91c1c";ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(X(i),m.t);ctx.lineTo(X(i),h-m.b);ctx.stroke()});ctx.setLineDash([]);
+ function line(vals,color,dash=[]){ctx.strokeStyle=color;ctx.lineWidth=1.7;ctx.setLineDash(dash);ctx.beginPath();vals.forEach((v,i)=>i?ctx.lineTo(X(i),Y(v)):ctx.moveTo(X(i),Y(v)));ctx.stroke();ctx.setLineDash([])}
+ line(s.observed,"#65788b");line(s.latent,"#b45309",[4,3]);line(s.prediction,"#087e8b");
+ ctx.fillStyle="#587083";ctx.textAlign="center";[0,12,24,36,47].forEach(i=>ctx.fillText("N"+String(i).padStart(2,"0"),X(i),h-12));
+ $("scenario-meta").textContent=regimes[s.regime]+"; "+s.pattern+"; "+s.sample_id+(s.regime==="nominal"?"":"; unfamiliar pattern — review required.");
+ $("trace-table").replaceChildren();s.prediction.forEach((v,i)=>{const tr=document.createElement("tr");["N"+String(i).padStart(2,"0"),v,s.observed[i],s.latent[i],s.lower[i],s.upper[i]].forEach((value,j)=>{const td=document.createElement("td");td.textContent=j?value.toFixed(4):value;if(j)td.className="num";tr.append(td)});$("trace-table").append(tr)});
+}
+data.scenarios.forEach((s,i)=>{const o=document.createElement("option");o.value=i;o.textContent=regimes[s.regime]+" — "+s.pattern+" ("+(i%4+1)+")";$("scenario").append(o)});
+data.uncertainty.forEach(r=>{const tr=document.createElement("tr");[regimes[r.regime],(100*r.entry_coverage).toFixed(1)+"%",(100*r.simultaneous_donor_coverage).toFixed(1)+"%",r.mean_interval_width.toFixed(3)].forEach((v,i)=>{const td=document.createElement("td");td.textContent=v;if(i)td.className="num";tr.append(td)});$("coverage-table").append(tr)});
+$("regime").addEventListener("change",renderBars);$("metric").addEventListener("change",renderBars);$("scenario").addEventListener("change",renderScenario);window.addEventListener("resize",renderScenario);renderBars();renderScenario();
+</script></body></html>
